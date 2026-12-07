@@ -202,7 +202,7 @@ const ResumeComponent = (props: IResumeComponentProps) => {
             <div></div>
           </WorkExperienceHeader>
           <WorkExperienceDescription>
-            Multiplayer open-world survival game. Nearly 1,000,000 Steam wishlist adds and over 450,000 sales.
+            Multiplayer open-world survival game. Nearly 1,800,000 Steam wishlist adds and over 856,000 sales.
           </WorkExperienceDescription>
         </WorkExperience>
         <WorkExperience>
