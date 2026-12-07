@@ -140,9 +140,9 @@ const Home = () => {
         <Section aria-labelledby="education">
           <H2 id="education">Education</H2>
           <P>
-            I attended <a href="https://uwo.ca/">the University of Western Ontario</a> for 7 years. I earned my BSc in computer science and
-            astrophysics, followed by my MSc in computer science. I had a brief period of astrophysics study at the{' '}
-            <a href="https://www.hku.hk/">University of Hong Kong</a>.
+            I attended <a href="https://uwo.ca/">the University of Western Ontario</a> for 7 years over a very long BSc and an MSc. I earned
+            my BSc in computer science and astrophysics, followed by my MSc in computer science. I had a brief period of astrophysics study
+            at the <a href="https://www.hku.hk/">University of Hong Kong</a>. I have aspirations to earn a PhD in astrophysics.
           </P>
           <P>
             You can read <a href="/bachelor-thesis.pdf">my bachelor's thesis here</a>. My{' '}
@@ -151,7 +151,9 @@ const Home = () => {
         </Section>
         <Section aria-labelledby="personal">
           <H2 id="personal">Personal</H2>
-          <P>My hobbies include language learning (studying Chinese, Cantonese, Spanish, Thai, among others) and collecting geodes.</P>
+          <P>
+            My hobbies include language learning (studying Chinese, Cantonese, Spanish, Thai, Hindi, among others) and collecting geodes.
+          </P>
           <P>I watch a ton of movies, especially dramas, thrillers, and sci-fi, and maintain a somewhat large personal collection.</P>
           <P>
             My favorite music genres include electronic (drum and bass, Y2K, industrial, house, trip hop, bass), folk, and progressive rock.
@@ -159,17 +161,19 @@ const Home = () => {
           </P>
           <P>
             My favorite author is <a href="https://www.gregegan.net/">Greg Egan</a>. You should buy some of his anthologies if you're at all
-            interested in hard sci-fi.
+            interested in hard sci-fi. Some favorite short stories by him include Learning To Be Me, The Infinite Assassin, Reasons to be
+            Cheerful, Axiomatic, and Luminous/Dark Integers.
           </P>
           <P>
-            My favorite games include <a href="https://en.wikipedia.org/wiki/Subnautica">Subnautica</a>, the{' '}
+            My favorite games include <a href="https://en.wikipedia.org/wiki/Subnautica">Subnautica</a> and{' '}
+            <a href="https://en.wikipedia.org/wiki/Subnautica_2">its sequel</a>, the{' '}
             <a href="https://en.wikipedia.org/wiki/Half-Life_(series)">Half-Life</a> series,{' '}
+            <a href="https://en.wikipedia.org/wiki/Black_Mesa_(video_game)">Black Mesa</a>,{' '}
             <a href="https://en.wikipedia.org/wiki/Left_4_Dead_(franchise)">Left 4 Dead 1 &amp; 2</a>, the{' '}
             <a href="https://en.wikipedia.org/wiki/Mass_Effect">Mass Effect</a> series,{' '}
             <a href="https://en.wikipedia.org/wiki/Fallout:_New_Vegas">Fallout: New Vegas</a>,{' '}
             <a href="https://store.steampowered.com/app/1876590/I_Am_Your_Beast/">I Am Your Beast</a>,{' '}
-            <a href="https://en.wikipedia.org/wiki/Ultrakill">Ultrakill</a>,{' '}
-            <a href="https://store.steampowered.com/app/2615540/VOIDBREAKER/">VOID/BREAKER</a>, and{' '}
+            <a href="https://en.wikipedia.org/wiki/Ultrakill">Ultrakill</a>, and{' '}
             <a href="https://en.wikipedia.org/wiki/Project_Zomboid">Project Zomboid</a>. Generally I enjoy first-person shooters, RPGs, and
             simulation games. I also play a lot of games in VR.
           </P>
@@ -177,14 +181,14 @@ const Home = () => {
             My <a href="https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator">MBTI</a> is ENTJ.
           </P>
           <P>
-            I play the banjo (clawhammer, not Scruggs). I used to play the guitar, flute, and violin, but it's been years since I've done
-            that.
+            I play the banjo (clawhammer, not Scruggs). I sometimes play the guitar. I used to play the flute and violin, but it's been
+            years since I've done that.
           </P>
         </Section>
         <Section aria-labelledby="contact">
           <H2 id="contact">Contact</H2>
           <P>
-            Send an email to <a href="mailto:kyle@kylewindsor.io">kyle@kylewindsor.io</a>.
+            Send an email to <a href="mailto:kyle@kylewindsor.io">kyle@kylewindsor.io</a>. I read everything.
           </P>
         </Section>
         <Section aria-label="Website Source Code">

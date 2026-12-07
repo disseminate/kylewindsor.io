@@ -20,7 +20,7 @@ export const WORK_EXPERIENCES: IWorkExperience[] = [
     url: 'https://ramjetstudios.com/',
     startYear: 2022,
     description:
-      'Co-Founder & CEO. Designed all code systems for the survival game VEIN; wrote all code; implemented web apps, Discord bots, and tooling.',
+      'Co-Founder. Designed all code systems for the survival game VEIN; wrote most code; implemented web apps, Discord bots, and tooling. Managed all employees.',
     tags: ['C++', 'Unreal Engine', 'Node', 'React', 'PostgreSQL', 'SQLite', 'GraphQL'],
     realm: [EWorkExperienceRealm.Games, EWorkExperienceRealm.Web],
   },
